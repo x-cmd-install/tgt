@@ -37,22 +37,22 @@ Total: **19,766** lines of code across **85** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,054 · **Forks**: 56 · **Open issues**: 55 · **Contributors**: 16
+- **Stars**: 1,055 · **Forks**: 56 · **Open issues**: 55 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 309 · **Open PRs**: 2 · **Closed issues**: 40 · **Open issues**: 15 · **Commits**: 939
+- **Releases**: 2 · **Merged PRs**: 309 · **Open PRs**: 3 · **Closed issues**: 40 · **Open issues**: 15 · **Commits**: 939
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 1 | 0 | 1 | 3 |
-| last60d | 2026-09-30 | 0 | 13 | 1 | 0 | 1 | 12 |
-| 90d | 2026-08-31 | 0 | 22 | 1 | 0 | 1 | 23 |
-| last180d | 2026-06-02 | 0 | 49 | 1 | 0 | 1 | 52 |
-| 360d | 2025-12-04 | 1 | 142 | 1 | 12 | 6 | 350 |
-| last720d | 2024-12-09 | 1 | 239 | 1 | 17 | 11 | 548 |
+| 30d | 2026-10-31 | 0 | 4 | 2 | 0 | 1 | 3 |
+| last60d | 2026-10-01 | 0 | 13 | 2 | 0 | 1 | 12 |
+| 90d | 2026-09-01 | 0 | 22 | 2 | 0 | 1 | 23 |
+| last180d | 2026-06-03 | 0 | 49 | 2 | 0 | 1 | 52 |
+| 360d | 2025-12-05 | 1 | 142 | 2 | 12 | 6 | 350 |
+| last720d | 2024-12-10 | 1 | 239 | 2 | 17 | 11 | 541 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for tgt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:44:13Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:42:44Z._
