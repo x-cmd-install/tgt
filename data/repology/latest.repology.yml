@@ -1,92 +1,18 @@
-- repo: raspbian_testing
-  subrepo: main
+- repo: ubuntu_14_04
+  subrepo: trusty/main
   srcname: tgt
   binnames:
     - tgt
-    - tgt-rbd
-    - tgt-glusterfs
   visiblename: tgt
-  version: 1.0.85
-  origversion: 1:1.0.85-1.3
+  version: 1.0.43
+  origversion: 1:1.0.43-0ubuntu4
   status: outdated
   maintainers:
-    - apoikos@debian.org
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - ben@decadent.org.uk
+    - fs@debian.org
   categories:
     - net
-- repo: nix_stable_24_11
-  srcname: tgt
-  visiblename: tgt
-  version: 1.0.93
-  origversion: null
-  status: outdated
-  summary: iSCSI Target daemon with RDMA support
-  maintainers:
-    - git@danielschaefer.me
-  licenses:
-    - GPL-2.0-only
-- repo: nix_stable_25_05
-  srcname: tgt
-  visiblename: tgt
-  version: 1.0.95
-  origversion: null
-  status: outdated
-  summary: iSCSI Target daemon with RDMA support
-  maintainers:
-    - git@danielschaefer.me
-  licenses:
-    - GPL-2.0-only
-- repo: nix_stable_25_11
-  srcname: tgt
-  visiblename: tgt
-  version: 1.0.95
-  origversion: null
-  status: outdated
-  summary: iSCSI Target daemon with RDMA support
-  maintainers:
-    - git@danielschaefer.me
-  licenses:
-    - GPL-2.0-only
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: tgt
-  binnames:
-    - tgt
-    - tgt-glusterfs
-    - tgt-rbd
-  visiblename: tgt
-  version: 1.0.85
-  origversion: 1:1.0.85-1.3
-  status: outdated
-  maintainers:
-    - apoikos@debian.org
-  categories:
-    - net
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: tgt
-  binnames:
-    - tgt
-    - tgt-rbd
-    - tgt-glusterfs
-  visiblename: tgt
-  version: 1.0.85
-  origversion: 1:1.0.85-1+deb12u1
-  status: outdated
-  maintainers:
-    - apoikos@debian.org
-  categories:
-    - net
-- repo: nix_stable_24_05
-  srcname: tgt
-  visiblename: tgt
-  version: 1.0.91
-  origversion: null
-  status: outdated
-  summary: iSCSI Target daemon with RDMA support
-  maintainers:
-    - git@danielschaefer.me
-  licenses:
-    - GPL-2.0-only
 - repo: aosc
   srcname: app-admin/tgt
   binname: tgt
@@ -104,27 +30,12 @@
   srcname: tgt
   binname: tgt
   visiblename: tgt
-  version: 1.0.98
-  origversion: 1.0.98-1
+  version: 1.0.99
+  origversion: 1.0.99-1
   status: newest
   summary: iSCSI Target STGT for Arch Linux
   licenses:
     - GPL-2.0-only
-- repo: debian_11
-  subrepo: bullseye-security/main
-  srcname: tgt
-  binnames:
-    - tgt
-    - tgt-rbd
-    - tgt-glusterfs
-  visiblename: tgt
-  version: 1.0.80
-  origversion: 1:1.0.80-1+deb11u1
-  status: outdated
-  maintainers:
-    - apoikos@debian.org
-  categories:
-    - net
 - repo: debian_11
   subrepo: bullseye/main
   srcname: tgt
@@ -135,6 +46,21 @@
   visiblename: tgt
   version: 1.0.80
   origversion: 1:1.0.80-1
+  status: outdated
+  maintainers:
+    - apoikos@debian.org
+  categories:
+    - net
+- repo: debian_11
+  subrepo: bullseye-security/main
+  srcname: tgt
+  binnames:
+    - tgt
+    - tgt-rbd
+    - tgt-glusterfs
+  visiblename: tgt
+  version: 1.0.80
+  origversion: 1:1.0.80-1+deb11u1
   status: outdated
   maintainers:
     - apoikos@debian.org
@@ -275,21 +201,6 @@
     - apoikos@debian.org
   categories:
     - net
-- repo: parrot
-  subrepo: parrot/main
-  srcname: tgt
-  binnames:
-    - tgt
-    - tgt-rbd
-    - tgt-glusterfs
-  visiblename: tgt
-  version: 1.0.85
-  origversion: 1:1.0.85-1.3
-  status: outdated
-  maintainers:
-    - apoikos@debian.org
-  categories:
-    - net
 - repo: gentoo
   srcname: sys-block/tgt
   visiblename: sys-block/tgt
@@ -405,7 +316,7 @@
   visiblename: tgt
   version: 1.0.98
   origversion: 1.0.98-1
-  status: newest
+  status: outdated
   summary: iSCSI Target STGT for Arch Linux
   licenses:
     - GPL-2.0-only
@@ -414,8 +325,8 @@
   srcname: tgt
   binname: tgt
   visiblename: tgt
-  version: 1.0.98
-  origversion: 1.0.98-1
+  version: 1.0.99
+  origversion: 1.0.99-1
   status: newest
   summary: iSCSI Target STGT for Arch Linux
   licenses:
@@ -425,13 +336,68 @@
   srcname: tgt
   binname: tgt
   visiblename: tgt
-  version: 1.0.98
-  origversion: 1.0.98-1
+  version: 1.0.99
+  origversion: 1.0.99-1
   status: newest
   summary: iSCSI Target STGT for Arch Linux
   licenses:
     - GPL-2.0-only
+- repo: nix_stable_24_05
+  srcname: tgt
+  visiblename: tgt
+  version: 1.0.91
+  origversion: null
+  status: outdated
+  summary: iSCSI Target daemon with RDMA support
+  maintainers:
+    - git@danielschaefer.me
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_24_11
+  srcname: tgt
+  visiblename: tgt
+  version: 1.0.93
+  origversion: null
+  status: outdated
+  summary: iSCSI Target daemon with RDMA support
+  maintainers:
+    - git@danielschaefer.me
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_25_05
+  srcname: tgt
+  visiblename: tgt
+  version: 1.0.95
+  origversion: null
+  status: outdated
+  summary: iSCSI Target daemon with RDMA support
+  maintainers:
+    - git@danielschaefer.me
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_25_11
+  srcname: tgt
+  visiblename: tgt
+  version: 1.0.95
+  origversion: null
+  status: outdated
+  summary: iSCSI Target daemon with RDMA support
+  maintainers:
+    - git@danielschaefer.me
+  licenses:
+    - GPL-2.0-only
 - repo: nix_stable_26_05
+  srcname: tgt
+  visiblename: tgt
+  version: 1.0.95
+  origversion: null
+  status: outdated
+  summary: iSCSI Target daemon with RDMA support
+  maintainers:
+    - git@danielschaefer.me
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_26_11
   srcname: tgt
   visiblename: tgt
   version: 1.0.95
@@ -583,17 +549,21 @@
     - m.storchak@gmail.com
   categories:
     - net
-- repo: parabola
-  subrepo: extra
+- repo: pardus_21
+  subrepo: updates/main
   srcname: tgt
-  binname: tgt
+  binnames:
+    - tgt
+    - tgt-rbd
+    - tgt-glusterfs
   visiblename: tgt
-  version: 1.0.98
-  origversion: 1.0.98-1
-  status: newest
-  summary: iSCSI Target STGT for Arch Linux
-  licenses:
-    - GPL-2.0-only
+  version: 1.0.80
+  origversion: 1:1.0.80-1+deb11u1
+  status: outdated
+  maintainers:
+    - apoikos@debian.org
+  categories:
+    - net
 - repo: pardus_21
   subrepo: main
   srcname: tgt
@@ -609,16 +579,16 @@
     - apoikos@debian.org
   categories:
     - net
-- repo: pardus_21
-  subrepo: updates/main
+- repo: parrot
+  subrepo: parrot/main
   srcname: tgt
   binnames:
     - tgt
     - tgt-rbd
     - tgt-glusterfs
   visiblename: tgt
-  version: 1.0.80
-  origversion: 1:1.0.80-1+deb11u1
+  version: 1.0.85
+  origversion: 1:1.0.85-1.3
   status: outdated
   maintainers:
     - apoikos@debian.org
@@ -654,7 +624,52 @@
     - apoikos@debian.org
   categories:
     - net
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: tgt
+  binnames:
+    - tgt
+    - tgt-glusterfs
+    - tgt-rbd
+  visiblename: tgt
+  version: 1.0.85
+  origversion: 1:1.0.85-1.3
+  status: outdated
+  maintainers:
+    - apoikos@debian.org
+  categories:
+    - net
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: tgt
+  binnames:
+    - tgt
+    - tgt-rbd
+    - tgt-glusterfs
+  visiblename: tgt
+  version: 1.0.85
+  origversion: 1:1.0.85-1+deb12u1
+  status: outdated
+  maintainers:
+    - apoikos@debian.org
+  categories:
+    - net
 - repo: raspbian_stable
+  subrepo: main
+  srcname: tgt
+  binnames:
+    - tgt
+    - tgt-rbd
+    - tgt-glusterfs
+  visiblename: tgt
+  version: 1.0.85
+  origversion: 1:1.0.85-1.3
+  status: outdated
+  maintainers:
+    - apoikos@debian.org
+  categories:
+    - net
+- repo: raspbian_testing
   subrepo: main
   srcname: tgt
   binnames:
@@ -726,21 +741,6 @@
     - fs@debian.org
   categories:
     - net
-- repo: ubuntu_14_04
-  subrepo: trusty/main
-  srcname: tgt
-  binnames:
-    - tgt
-  visiblename: tgt
-  version: 1.0.43
-  origversion: 1:1.0.43-0ubuntu4
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - ben@decadent.org.uk
-    - fs@debian.org
-  categories:
-    - net
 - repo: ubuntu_16_04
   subrepo: xenial/main
   srcname: tgt
@@ -787,20 +787,6 @@
   categories:
     - net
 - repo: ubuntu_20_04
-  subrepo: focal-updates/main
-  srcname: tgt
-  binnames:
-    - tgt
-    - tgt-rbd
-  visiblename: tgt
-  version: 1.0.79
-  origversion: 1:1.0.79-2ubuntu1.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - net
-- repo: ubuntu_20_04
   subrepo: focal/main
   srcname: tgt
   binnames:
@@ -809,6 +795,20 @@
   visiblename: tgt
   version: 1.0.79
   origversion: 1:1.0.79-2ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - net
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
+  srcname: tgt
+  binnames:
+    - tgt
+    - tgt-rbd
+  visiblename: tgt
+  version: 1.0.79
+  origversion: 1:1.0.79-2ubuntu1.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -924,9 +924,9 @@
   srcname: tgt
   binname: tgt
   visiblename: tgt
-  version: 1.0.97
-  origversion: 1.0.97_1
-  status: outdated
+  version: 1.0.99
+  origversion: 1.0.99_1
+  status: newest
   summary: Linux SCSI target framework
   maintainers:
     - leah@vuxu.org
