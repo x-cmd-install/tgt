@@ -47,12 +47,12 @@ Total: **19,766** lines of code across **85** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 8 | 2 | 0 | 1 | 8 |
-| 90d | 2026-09-12 | 0 | 20 | 2 | 0 | 1 | 21 |
-| last180d | 2026-06-14 | 0 | 46 | 2 | 0 | 1 | 51 |
-| 360d | 2025-12-16 | 1 | 138 | 2 | 12 | 6 | 336 |
-| last720d | 2024-12-21 | 1 | 237 | 2 | 17 | 11 | 537 |
+| 30d | 2026-11-12 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 8 | 2 | 0 | 1 | 8 |
+| 90d | 2026-09-13 | 0 | 20 | 2 | 0 | 1 | 21 |
+| last180d | 2026-06-15 | 0 | 45 | 2 | 0 | 1 | 51 |
+| 360d | 2025-12-17 | 1 | 138 | 2 | 12 | 6 | 336 |
+| last720d | 2024-12-22 | 1 | 237 | 2 | 17 | 11 | 537 |
 
 ## Release assets
 
@@ -63,6 +63,22 @@ Total: **19,766** lines of code across **85** files in the top 5 languages.
 | [tgt-v1.0.0-rc1-x86_64-pc-windows-msvc.tar.gz](https://github.com/FedericoBruzzone/tgt/releases/download/v1.0.0-rc1/tgt-v1.0.0-rc1-x86_64-pc-windows-msvc.tar.gz) | 15.4 MiB | `native/win/x64` |
 | [tgt-v1.0.0-rc1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/FedericoBruzzone/tgt/releases/download/v1.0.0-rc1/tgt-v1.0.0-rc1-x86_64-unknown-linux-gnu.tar.gz) | 18.5 MiB | `native/linux/x64/glibc` |
 
+## Distribution status
+
+Reported by **67** distros on [repology.org](https://repology.org/project/tgt). **4** are ✅ on the latest upstream release, **60** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.0.85` | ⚠️ outdated |
+| Debian 14 | `1.0.85` | ⚠️ outdated |
+| Debian 13 | `1.0.85` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.0.85` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.0.85` | ⚠️ outdated |
+| Arch | `1.0.99` | ✅ latest |
+| Nix unstable | `1.0.95` | ⚠️ outdated |
+| Void | `1.0.99` | ✅ latest |
+| openSUSE Tumbleweed | `1.0.97` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for tgt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tgt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -72,4 +88,4 @@ Install metadata for tgt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:54:32Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:28:10Z._
