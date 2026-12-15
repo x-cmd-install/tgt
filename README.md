@@ -14,11 +14,11 @@ x install tgt
 
 ## Code insight
 
-Total: **19,766** lines of code across **85** files in the top 5 languages.
+Total: **19,765** lines of code across **85** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 18,821 | 839 | 1,565 | 66 |
+| Rust | 18,820 | 839 | 1,565 | 66 |
 | Toml | 809 | 223 | 94 | 16 |
 | Nix | 71 | 1 | 8 | 1 |
 | Makefile | 35 | 26 | 12 | 1 |
@@ -32,27 +32,27 @@ Total: **19,766** lines of code across **85** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0-rc1` (2026-05-25)
-- **Last commit**: 2026-11-10
+- **Last commit**: 2026-12-15
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 1,063 · **Forks**: 57 · **Open issues**: 55 · **Contributors**: 16
+- **Stars**: 1,063 · **Forks**: 56 · **Open issues**: 55 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 309 · **Open PRs**: 6 · **Closed issues**: 40 · **Open issues**: 15 · **Commits**: 939
+- **Releases**: 2 · **Merged PRs**: 314 · **Open PRs**: 1 · **Closed issues**: 40 · **Open issues**: 15 · **Commits**: 950
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 8 | 5 | 0 | 1 | 5 |
-| 90d | 2026-09-15 | 0 | 16 | 5 | 0 | 1 | 17 |
-| last180d | 2026-06-17 | 0 | 45 | 5 | 0 | 1 | 47 |
-| 360d | 2025-12-19 | 1 | 138 | 5 | 12 | 6 | 332 |
-| last720d | 2024-12-24 | 1 | 236 | 5 | 17 | 11 | 535 |
+| 30d | 2026-11-15 | 0 | 5 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-16 | 0 | 13 | 0 | 0 | 1 | 16 |
+| 90d | 2026-09-16 | 0 | 21 | 0 | 0 | 1 | 28 |
+| last180d | 2026-06-18 | 0 | 50 | 0 | 0 | 1 | 58 |
+| 360d | 2025-12-20 | 1 | 143 | 0 | 12 | 6 | 343 |
+| last720d | 2024-12-25 | 1 | 241 | 0 | 17 | 10 | 545 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for tgt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:08:21Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:32:12Z._
