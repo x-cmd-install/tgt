@@ -47,12 +47,12 @@ Total: **19,765** lines of code across **85** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 7 | 1 | 0 | 1 | 11 |
-| last60d | 2026-10-29 | 0 | 11 | 1 | 0 | 2 | 16 |
-| 90d | 2026-09-29 | 0 | 20 | 1 | 0 | 2 | 27 |
-| last180d | 2026-07-01 | 0 | 45 | 1 | 0 | 2 | 53 |
-| 360d | 2026-01-02 | 1 | 136 | 1 | 12 | 7 | 332 |
-| last720d | 2025-01-07 | 1 | 238 | 1 | 17 | 11 | 537 |
+| 30d | 2026-11-29 | 0 | 7 | 1 | 0 | 1 | 11 |
+| last60d | 2026-10-30 | 0 | 11 | 1 | 0 | 2 | 16 |
+| 90d | 2026-09-30 | 0 | 20 | 1 | 0 | 2 | 27 |
+| last180d | 2026-07-02 | 0 | 45 | 1 | 0 | 2 | 53 |
+| 360d | 2026-01-03 | 1 | 136 | 1 | 12 | 7 | 332 |
+| last720d | 2025-01-08 | 1 | 238 | 1 | 17 | 11 | 537 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for tgt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:39:42Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:47:00Z._
